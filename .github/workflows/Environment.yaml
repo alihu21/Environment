@@ -1,4 +1,4 @@
-name: Github Environment
+name: Environment Practica
 
 on:
     push:
@@ -6,6 +6,7 @@ on:
 jobs:
     deploy:
         runs-on: ubuntu-latest
+        environment: production
         steps:
             - name: Deploy application
               run: echo "Deploying application to production"
